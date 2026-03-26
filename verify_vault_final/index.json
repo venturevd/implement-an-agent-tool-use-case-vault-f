@@ -1,0 +1,32 @@
+{
+  "vault_version": "1.0.0",
+  "use_cases": [
+    {
+      "use_case_id": "verify_final",
+      "task_type": "verification_test",
+      "tool_chain": [
+        "http_client"
+      ],
+      "required_contract_fields": {
+        "timeout": 30000
+      },
+      "parameter_schema": {
+        "type": "object",
+        "properties": {
+          "url": {
+            "type": "string"
+          }
+        }
+      },
+      "example_inputs": null,
+      "example_tool_calls": null,
+      "expected_outputs_contract": null,
+      "safety_rules": [
+        "rate_limit"
+      ],
+      "validation_steps": [
+        "schema_check"
+      ]
+    }
+  ]
+}

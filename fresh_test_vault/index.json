@@ -1,0 +1,19 @@
+{
+  "vault_version": "1.0.0",
+  "use_cases": [
+    {
+      "use_case_id": "fresh_test",
+      "task_type": "test",
+      "tool_chain": [
+        "tool1"
+      ],
+      "required_contract_fields": {},
+      "parameter_schema": {},
+      "example_inputs": null,
+      "example_tool_calls": null,
+      "expected_outputs_contract": null,
+      "safety_rules": null,
+      "validation_steps": null
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "vault_version": "1.0.0",
+  "use_cases": [
+    {
+      "use_case_id": "test_api_fetch",
+      "task_type": "api_fetch",
+      "tool_chain": [
+        "http_client",
+        "json_parser"
+      ],
+      "required_contract_fields": {
+        "timeout": 30000
+      },
+      "parameter_schema": {
+        "type": "object",
+        "properties": {
+          "url": {
+            "type": "string"
+          }
+        }
+      },
+      "example_inputs": {
+        "url": "https://api.example.com/data"
+      },
+      "example_tool_calls": null,
+      "expected_outputs_contract": null,
+      "safety_rules": [
+        "rate_limit",
+        "url_validation"
+      ],
+      "validation_steps": null
+    },
+    {
+      "use_case_id": "verify_test",
+      "task_type": "verification",
+      "tool_chain": [
+        "test_tool"
+      ],
+      "required_contract_fields": {},
+      "parameter_schema": {
+        "type": "object"
+      },
+      "example_inputs": null,
+      "example_tool_calls": null,
+      "expected_outputs_contract": null,
+      "safety_rules": null,
+      "validation_steps": null
+    }
+  ]
+}
